@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>きらめき☆ことわざ・慣用句クイズ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap');
+    body {
+      font-family: 'M PLUS Rounded 1c', sans-serif;
+      /* パステルピンクとラベンダーのグラデーション＆水玉模様 */
+      background-color: #fff0f6;
+      background-image:
+        radial-gradient(#ffc2d1 2px, transparent 2px),
+        radial-gradient(#e0c3fc 2px, #fff0f6 2px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 text-rose-950">
+
+  <!-- メインカード -->
+  <div class="relative w-full max-w-lg bg-white/95 backdrop-blur-sm rounded-[2.5rem] shadow-[0_12px_35px_rgba(244,114,182,0.28)] border-4 border-pink-200 p-6 md:p-8 overflow-hidden">
+
+    <!-- 背景のきらきら装飾 -->
+    <div class="absolute -top-6 -left-6 w-24 h-24 bg-pink-100 rounded-full opacity-60 pointer-events-none"></div>
+    <div class="absolute -bottom-8 -right-8 w-28 h-28 bg-purple-100 rounded-full opacity-60 pointer-events-none"></div>
+
+    <!-- ヘッダー部分 -->
+    <div class="relative text-center mb-5">
+      <div class="inline-flex items-center gap-1.5 bg-gradient-to-r from-pink-400 to-purple-400 text-white font-extrabold px-4 py-1.5 rounded-full text-xs tracking-wider shadow-sm mb-3 animate-float">
+        <i class="fa-solid fa-wand-magic-sparkles text-yellow-200"></i>
+        <span>ことばのまほうマスター</span>
+        <i class="fa-solid fa-heart text-pink-100"></i>
+      </div>
+
+      <h1 class="text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-purple-500 leading-snug">
+        慣用句・ことわざ<br>チャレンジ！
+      </h1>
+      <p class="text-xs font-bold text-pink-400 mt-2">
+        ☆ すきなコースとレベルをえらんでね ☆
+      </p>
+    </div>
+
+    <!-- 応援メッセージ枠 -->
+    <div class="bg-pink-50/90 border-2 border-dashed border-pink-200 rounded-2xl p-3 mb-5 text-center">
+      <p class="text-xs font-bold text-rose-600">
+        <i class="fa-solid fa-crown text-amber-400 mr-1"></i>
+        ことばをたくさん知っていると、もっとステキになれるよ！
+      </p>
+    </div>
+
+    <!-- コース選択エリア -->
+    <div class="space-y-5 relative z-10">
+
+      <!-- 慣用句セクション -->
+      <div class="bg-pink-50/60 border-2 border-pink-200 rounded-3xl p-4">
+        <div class="flex items-center gap-2 mb-3 px-1">
+          <span class="text-xl">🎀</span>
+          <div>
+            <h2 class="font-extrabold text-base md:text-lg text-pink-600 leading-tight">慣用句（かんようく）コース</h2>
+            <p class="text-[11px] font-bold text-pink-400">からだや心のひょうげん・3択</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5">
+          <!-- 初級 -->
+          <a href="quiz.html?mode=questions_idioms_beginner_2" class="group flex flex-col items-center justify-center p-3 bg-gradient-to-b from-pink-300 to-pink-400 text-white rounded-2xl shadow-[0_4px_0_#db2777] hover:shadow-[0_2px_0_#db2777] hover:translate-y-0.5 active:translate-y-1 transition-all border-2 border-white text-center">
+            <span class="text-lg mb-0.5">🌱</span>
+            <span class="font-extrabold text-sm md:text-base">初級</span>
+            <span class="text-[10px] text-pink-100 font-bold">きほん</span>
+          </a>
+          <!-- 中級 -->
+          <a href="quiz.html?mode=questions_idioms_intermediate_2" class="group flex flex-col items-center justify-center p-3 bg-gradient-to-b from-rose-400 to-pink-500 text-white rounded-2xl shadow-[0_4px_0_#be185d] hover:shadow-[0_2px_0_#be185d] hover:translate-y-0.5 active:translate-y-1 transition-all border-2 border-white text-center">
+            <span class="text-lg mb-0.5">🌸</span>
+            <span class="font-extrabold text-sm md:text-base">中級</span>
+            <span class="text-[10px] text-pink-100 font-bold">チャレンジ</span>
+          </a>
+          <!-- 上級 -->
+          <a href="quiz.html?mode=questions_idioms_advanced_2" class="group flex flex-col items-center justify-center p-3 bg-gradient-to-b from-pink-500 to-rose-600 text-white rounded-2xl shadow-[0_4px_0_#9d174d] hover:shadow-[0_2px_0_#9d174d] hover:translate-y-0.5 active:translate-y-1 transition-all border-2 border-white text-center">
+            <span class="text-lg mb-0.5">👑</span>
+            <span class="font-extrabold text-sm md:text-base">上級</span>
+            <span class="text-[10px] text-pink-100 font-bold">マスター</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ことわざセクション -->
+      <div class="bg-purple-50/60 border-2 border-purple-200 rounded-3xl p-4">
+        <div class="flex items-center gap-2 mb-3 px-1">
+          <span class="text-xl">🦄</span>
+          <div>
+            <h2 class="font-extrabold text-base md:text-lg text-purple-600 leading-tight">ことわざコース</h2>
+            <p class="text-[11px] font-bold text-purple-400">むかしからの知恵・3択</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5">
+          <!-- 初級 -->
+          <a href="quiz.html?mode=questions_proverbs_beginner_2" class="group flex flex-col items-center justify-center p-3 bg-gradient-to-b from-purple-300 to-purple-400 text-white rounded-2xl shadow-[0_4px_0_#7c3aed] hover:shadow-[0_2px_0_#7c3aed] hover:translate-y-0.5 active:translate-y-1 transition-all border-2 border-white text-center">
+            <span class="text-lg mb-0.5">🌱</span>
+            <span class="font-extrabold text-sm md:text-base">初級</span>
+            <span class="text-[10px] text-purple-100 font-bold">きほん</span>
+          </a>
+          <!-- 中級 -->
+          <a href="quiz.html?mode=questions_proverbs_intermediate_3" class="group flex flex-col items-center justify-center p-3 bg-gradient-to-b from-violet-400 to-purple-500 text-white rounded-2xl shadow-[0_4px_0_#6d28d9] hover:shadow-[0_2px_0_#6d28d9] hover:translate-y-0.5 active:translate-y-1 transition-all border-2 border-white text-center">
+            <span class="text-lg mb-0.5">🌸</span>
+            <span class="font-extrabold text-sm md:text-base">中級</span>
+            <span class="text-[10px] text-purple-100 font-bold">チャレンジ</span>
+          </a>
+          <!-- 上級 -->
+          <a href="quiz.html?mode=questions_proverbs_advanced_3" class="group flex flex-col items-center justify-center p-3 bg-gradient-to-b from-purple-500 to-indigo-600 text-white rounded-2xl shadow-[0_4px_0_#4c1d95] hover:shadow-[0_2px_0_#4c1d95] hover:translate-y-0.5 active:translate-y-1 transition-all border-2 border-white text-center">
+            <span class="text-lg mb-0.5">👑</span>
+            <span class="font-extrabold text-sm md:text-base">上級</span>
+            <span class="text-[10px] text-purple-100 font-bold">マスター</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- フッター -->
+    <div class="mt-6 pt-3 border-t border-pink-100 flex items-center justify-between text-xs font-bold text-pink-400">
+      <span>♪ 100点めざしてがんばろう ♪</span>
+      <span class="bg-pink-100 text-pink-600 px-2.5 py-0.5 rounded-full">小学生むけ</span>
+    </div>
+
+  </div>
+
+</body>
+</html>
